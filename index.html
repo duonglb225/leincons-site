@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEINCONS – Bitumen & Emulsion Supplier</title>
+  <style>
+    :root { --green-1:#eaf8ee; --green-2:#c9efd4; --green-3:#9fdfb5; --green-4:#74c892; --green-5:#4eab73; --text:#213547; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:var(--green-1)}
+    a{color:var(--green-5);text-decoration:none}
+    header{position:sticky;top:0;z-index:10;background:#ffffff;color:var(--text);border-bottom:1px solid #e7efe9}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+    .topbar{display:flex;align-items:center;gap:12px;padding:10px 0}
+    .logo{display:flex;align-items:center;gap:10px}
+    .logo img{height:clamp(64px,12vw,128px);width:auto;display:block;background:transparent;border-radius:0;box-shadow:none}
+    .lang{margin-left:auto}
+    .lang a{color:var(--text);margin-left:10px;font-weight:700}
+    nav{background:var(--green-4)}
+    .nav{display:flex;gap:18px;align-items:center;padding:8px 0;overflow:auto}
+    .nav a{color:#fff;font-weight:600;white-space:nowrap;padding:6px 8px;border-radius:8px}
+    .nav a:hover{background:rgba(255,255,255,.15)}
+    .hero{background:url('https://upload.wikimedia.org/wikipedia/commons/3/3b/Asphalt_Paving.jpg') center/cover no-repeat;min-height:320px;display:flex;align-items:center}
+    .hero .panel{background:rgba(0,0,0,.45);color:#fff;padding:20px;border-radius:14px}
+    .hero h1{margin:0 0 8px 0;font-size:28px}
+    .hero p{margin:0}
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;font-weight:700}
+    .btn.primary{background:#fff;color:var(--green-5)}
+    .btn.ghost{background:rgba(255,255,255,.2);color:#fff;border:1px solid rgba(255,255,255,.35)}
+    section{padding:28px 0}
+    h2.section-title{text-align:center;margin:0 0 18px 0}
+    .products{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .card{background:#fff;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.06);overflow:hidden}
+    .card img{width:100%;height:220px;object-fit:cover}
+    .card .body{padding:14px}
+    .badge{display:inline-block;background:var(--green-2);color:var(--text);padding:4px 8px;border-radius:999px;font-size:12px;font-weight:700}
+    .card h3{margin:8px 0 6px}
+    .card p{margin:0 0 10px 0;font-size:14px;color:#444}
+    .featured{grid-column:span 12}
+    @media(min-width:760px){ .featured{grid-column:span 6} }
+    .col{grid-column:span 12}
+    @media(min-width:760px){ .col{grid-column:span 3} }
+    .quote{display:grid;grid-template-columns:1fr;gap:16px}
+    .quote form{background:#fff;padding:16px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+    .field{display:flex;flex-direction:column;margin-bottom:10px}
+    .field input,.field textarea{padding:10px;border:1px solid #d8e7dc;border-radius:10px}
+    .field textarea{min-height:100px}
+    .quote .actions{display:flex;gap:10px}
+    footer{background:var(--green-4);color:#fff}
+    footer .grid{display:grid;gap:8px}
+    .contact a{color:#fff;font-weight:700}
+    /* Responsive tweaks */
+    @media (max-width: 640px){
+      .topbar{gap:8px;padding:8px 0}
+      .nav{gap:12px}
+      .hero{min-height:260px}
+    }
+    @media (max-width: 420px){
+      .nav{gap:8px}
+    }
+    @media (min-width: 1200px){
+      .wrap{max-width:1200px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a class="logo" href="#home" aria-label="LEINCONS Home">
+        <img src="logo-clean.png" alt="LEINCONS logo" />
+      </a>
+      <div class="lang">
+        <a href="#" onclick="setLang('en')">English</a>
+        <a href="#" onclick="setLang('lo')">ລາວ</a>
+      </div>
+    </div>
+    <nav>
+      <div class="wrap nav">
+        <a href="#home" data-en="Home" data-lo="ໜ້າຫຼັກ">Home</a>
+        <a href="#products" data-en="Products" data-lo="ສິນຄ້າ">Products</a>
+        <a href="#quote" data-en="Get a Quote" data-lo="ຂໍລາຄາ">Get a Quote</a>
+        <a href="#contact" data-en="Contact" data-lo="ຕິດຕໍ່">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="panel">
+        <h1 data-en="Premium Bitumen for Roads & Infrastructure" data-lo="ນ້ຳມັນຍາງຄຸນນະພາບສູງ ສໍາລັບຖະໜົນ ແລະ ໂຄງການ">Premium Bitumen for Roads & Infrastructure</h1>
+        <p data-en="Fast delivery across Vietnam & Laos. Technical specs compliant with TCVN/ASTM." data-lo="ຈັດສົ່ງໄວ ໃນຫວຽດນາມ ແລະ ລາວ. ມາດຕະຖານ TCVN/ASTM.">Fast delivery across Vietnam & Laos. Technical specs compliant with TCVN/ASTM.</p>
+        <div class="cta">
+          <a class="btn primary" href="#quote" data-en="Request a Quote" data-lo="ຂໍລາຄາ">Request a Quote</a>
+          <a class="btn ghost" href="https://wa.me/8562098268698" target="_blank" rel="noopener" data-en="WhatsApp" data-lo="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <h2 class="section-title" data-en="Our Products" data-lo="ສິນຄ້າຂອງພວກເຮົາ">Our Products</h2>
+      <div class="products">
+        <!-- AC60/70 (featured) -->
+        <article class="card featured">
+          <img src="ac6070.jpg" alt="Bitumen AC60/70 – penetration drums" />
+          <div class="body">
+            <span class="badge" data-en="Main Product" data-lo="ສິນຄ້າຫຼັກ">Main Product</span>
+            <h3 data-en="Bitumen AC60/70" data-lo="ນ້ຳມັນຍາງ AC60/70">Bitumen AC60/70</h3>
+            <p data-en="Penetration grade binder for highways. Stable supply and consistent specs." data-lo="ບິນເດີເກຣດ penetration ສໍາລັບຖະໜົນຫຼວງ. ສົ່ງມອບສະໝໍາເສມ ແລະ ມາດຕະຖານສະໝໍາເສມ.">Penetration grade binder for highways. Stable supply and consistent specs.</p>
+          </div>
+        </article>
+
+        <!-- MC70 -->
+        <article class="card col">
+          <img src="mc70.jpg" alt="Bitumen MC70 – tanker trailer" />
+          <div class="body">
+            <h3 data-en="Bitumen MC70" data-lo="ນ້ຳມັນຍາງ MC70">Bitumen MC70</h3>
+            <p data-en="Medium-curing cutback for prime coat and cold applications." data-lo="ຊະນິດ medium-curing ໃຊ້ສໍາລັບ prime coat ແລະ ວຽກເຢັນ.">Medium-curing cutback for prime coat and cold applications.</p>
+          </div>
+        </article>
+
+        <!-- CSS1 -->
+        <article class="card col">
+          <img src="css1.jpg" alt="Emulsion CSS1 – paving crew" />
+          <div class="body">
+            <h3 data-en="Cationic Emulsion CSS1" data-lo="ອີເມີຊັນ CSS1">Cationic Emulsion CSS1</h3>
+            <p data-en="Slow-setting emulsion for tack coat and cold mixes." data-lo="ແຕກຕົວຊ້າ ສໍາລັບ tack coat ແລະ ງານຜະສົມເຢັນ.">Slow-setting emulsion for tack coat and cold mixes.</p>
+          </div>
+        </article>
+
+        <!-- CRS2 -->
+        <article class="card col">
+          <img src="crs2.jpg" alt="Emulsion CRS2 – finished roadway" />
+          <div class="body">
+            <h3 data-en="Emulsion CRS2" data-lo="ອີເມີຊັນ CRS2">Emulsion CRS2</h3>
+            <p data-en="Rapid-setting emulsion for chip seals and surface treatments." data-lo="ແຕກຕົວໄວ ໃຊ້ສໍາລັບ chip seal ແລະ ງານຜິວທາງ.">Rapid-setting emulsion for chip seals and surface treatments.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="wrap">
+      <h2 class="section-title" data-en="Request a Quote" data-lo="ຂໍລາຄາ">Request a Quote</h2>
+      <div class="quote">
+        <form action="mailto:leincons.laos@gmail.com" method="post" enctype="text/plain">
+          <div class="field"><label data-en="Your Name" data-lo="ຊື່">Your Name</label><input name="name" required /></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required /></div>
+          <div class="field"><label data-en="Product & Quantity" data-lo="ສິນຄ້າ & ປະລິມານ">Product & Quantity</label><input name="product" placeholder="AC60/70 – 50 tons" required /></div>
+          <div class="field"><label data-en="Project Location" data-lo="ສະຖານທີ່ໂຄງການ">Project Location</label><input name="location" /></div>
+          <div class="field"><label data-en="Notes" data-lo="ໝາຍເຫດ">Notes</label><textarea name="message" required></textarea></div>
+          <div class="actions">
+            <button class="btn primary" type="submit" data-en="Send Request" data-lo="ສົ່ງຄໍາຂໍ">Send Request</button>
+            <a class="btn ghost" href="https://wa.me/8562098268698" target="_blank" rel="noopener" data-en="Chat on WhatsApp" data-lo="ຄຸຍຜ່ານ WhatsApp">Chat on WhatsApp</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap" style="padding:18px 0;">
+      <div class="grid">
+        <div class="contact">
+          <div><strong>WhatsApp:</strong> <a href="https://wa.me/8562098268698" target="_blank" rel="noopener">(856) 2098268698</a></div>
+          <div><strong>Email:</strong> <a href="mailto:leincons.laos@gmail.com">leincons.laos@gmail.com</a></div>
+        </div>
+        <div>© 2025 LEINCONS.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang){
+      document.querySelectorAll('[data-'+lang+']').forEach(el=>{el.textContent=el.getAttribute('data-'+lang)});
+    }
+  </script>
+</body>
+</html>
